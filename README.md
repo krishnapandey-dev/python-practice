@@ -5,7 +5,7 @@ Standalone exercises with executable checks.
 Requires Python 3.8 or later. Run one exercise:
 
 ```sh
-python3 exercises/07_nested_loops.py
+python3 exercises/09_recursion.py
 ```
 
 | Lesson | Topic | Source |
@@ -17,3 +17,5 @@ python3 exercises/07_nested_loops.py
 | 05 | For loops and ranges | [05_for_loops.py](exercises/05_for_loops.py) |
 | 06 | While loops and loop control | [06_while_loops.py](exercises/06_while_loops.py) |
 | 07 | Nested loops and patterns | [07_nested_loops.py](exercises/07_nested_loops.py) |
+| 08 | Functions and default arguments | [08_functions.py](exercises/08_functions.py) |
+| 09 | Recursion and Euclidean algorithm | [09_recursion.py](exercises/09_recursion.py) |
