@@ -5,7 +5,7 @@ Standalone exercises with executable checks.
 Requires Python 3.8 or later. Run one exercise:
 
 ```sh
-python3 exercises/10_strings.py
+python3 exercises/12_tuples.py
 ```
 
 | Lesson | Topic | Source |
@@ -20,3 +20,5 @@ python3 exercises/10_strings.py
 | 08 | Functions and default arguments | [08_functions.py](exercises/08_functions.py) |
 | 09 | Recursion and Euclidean algorithm | [09_recursion.py](exercises/09_recursion.py) |
 | 10 | Strings slicing and formatting | [10_strings.py](exercises/10_strings.py) |
+| 11 | Lists and copy semantics | [11_lists.py](exercises/11_lists.py) |
+| 12 | Tuples unpacking and enumerate | [12_tuples.py](exercises/12_tuples.py) |
