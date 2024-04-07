@@ -5,7 +5,7 @@ Standalone exercises with executable checks.
 Requires Python 3.8 or later. Run one exercise:
 
 ```sh
-python3 exercises/12_tuples.py
+python3 exercises/14_dictionaries.py
 ```
 
 | Lesson | Topic | Source |
@@ -22,3 +22,5 @@ python3 exercises/12_tuples.py
 | 10 | Strings slicing and formatting | [10_strings.py](exercises/10_strings.py) |
 | 11 | Lists and copy semantics | [11_lists.py](exercises/11_lists.py) |
 | 12 | Tuples unpacking and enumerate | [12_tuples.py](exercises/12_tuples.py) |
+| 13 | Sets and set algebra | [13_sets.py](exercises/13_sets.py) |
+| 14 | Dictionaries and frequency tables | [14_dictionaries.py](exercises/14_dictionaries.py) |
