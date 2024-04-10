@@ -5,7 +5,7 @@ Standalone exercises with executable checks.
 Requires Python 3.8 or later. Run one exercise:
 
 ```sh
-python3 exercises/16_sorting.py
+python3 exercises/18_modules.py
 ```
 
 | Lesson | Topic | Source |
@@ -26,3 +26,5 @@ python3 exercises/16_sorting.py
 | 14 | Dictionaries and frequency tables | [14_dictionaries.py](exercises/14_dictionaries.py) |
 | 15 | Comprehensions and nested data | [15_comprehensions.py](exercises/15_comprehensions.py) |
 | 16 | Sorting and key functions | [16_sorting.py](exercises/16_sorting.py) |
+| 17 | Scope closures and mutable defaults | [17_scope.py](exercises/17_scope.py) |
+| 18 | Modules and standard library | [18_modules.py](exercises/18_modules.py) |
