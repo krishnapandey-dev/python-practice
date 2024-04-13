@@ -5,7 +5,7 @@ Standalone exercises with executable checks.
 Requires Python 3.8 or later. Run one exercise:
 
 ```sh
-python3 exercises/18_modules.py
+python3 exercises/19_exceptions.py
 ```
 
 | Lesson | Topic | Source |
@@ -28,3 +28,4 @@ python3 exercises/18_modules.py
 | 16 | Sorting and key functions | [16_sorting.py](exercises/16_sorting.py) |
 | 17 | Scope closures and mutable defaults | [17_scope.py](exercises/17_scope.py) |
 | 18 | Modules and standard library | [18_modules.py](exercises/18_modules.py) |
+| 19 | Exceptions and validation | [19_exceptions.py](exercises/19_exceptions.py) |
