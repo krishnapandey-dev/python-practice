@@ -5,7 +5,7 @@ Standalone exercises with executable checks.
 Requires Python 3.8 or later. Run one exercise:
 
 ```sh
-python3 exercises/19_exceptions.py
+python3 exercises/21_properties.py
 ```
 
 | Lesson | Topic | Source |
@@ -29,3 +29,5 @@ python3 exercises/19_exceptions.py
 | 17 | Scope closures and mutable defaults | [17_scope.py](exercises/17_scope.py) |
 | 18 | Modules and standard library | [18_modules.py](exercises/18_modules.py) |
 | 19 | Exceptions and validation | [19_exceptions.py](exercises/19_exceptions.py) |
+| 20 | Classes and instance methods | [20_classes.py](exercises/20_classes.py) |
+| 21 | Properties and encapsulation | [21_properties.py](exercises/21_properties.py) |
