@@ -5,7 +5,7 @@ Standalone exercises with executable checks.
 Requires Python 3.8 or later. Run one exercise:
 
 ```sh
-python3 exercises/21_properties.py
+python3 exercises/23_dataclasses.py
 ```
 
 | Lesson | Topic | Source |
@@ -31,3 +31,5 @@ python3 exercises/21_properties.py
 | 19 | Exceptions and validation | [19_exceptions.py](exercises/19_exceptions.py) |
 | 20 | Classes and instance methods | [20_classes.py](exercises/20_classes.py) |
 | 21 | Properties and encapsulation | [21_properties.py](exercises/21_properties.py) |
+| 22 | Inheritance and polymorphism | [22_inheritance.py](exercises/22_inheritance.py) |
+| 23 | Dataclasses and value objects | [23_dataclasses.py](exercises/23_dataclasses.py) |
