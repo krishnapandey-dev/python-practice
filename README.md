@@ -5,7 +5,7 @@ Standalone exercises with executable checks.
 Requires Python 3.8 or later. Run one exercise:
 
 ```sh
-python3 exercises/23_dataclasses.py
+python3 exercises/25_decorators.py
 ```
 
 | Lesson | Topic | Source |
@@ -33,3 +33,5 @@ python3 exercises/23_dataclasses.py
 | 21 | Properties and encapsulation | [21_properties.py](exercises/21_properties.py) |
 | 22 | Inheritance and polymorphism | [22_inheritance.py](exercises/22_inheritance.py) |
 | 23 | Dataclasses and value objects | [23_dataclasses.py](exercises/23_dataclasses.py) |
+| 24 | Iterators and generators | [24_generators.py](exercises/24_generators.py) |
+| 25 | Decorators and function metadata | [25_decorators.py](exercises/25_decorators.py) |
