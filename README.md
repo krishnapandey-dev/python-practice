@@ -5,7 +5,7 @@ Standalone exercises with executable checks.
 Requires Python 3.8 or later. Run one exercise:
 
 ```sh
-python3 exercises/25_decorators.py
+python3 exercises/27_serialization.py
 ```
 
 | Lesson | Topic | Source |
@@ -35,3 +35,5 @@ python3 exercises/25_decorators.py
 | 23 | Dataclasses and value objects | [23_dataclasses.py](exercises/23_dataclasses.py) |
 | 24 | Iterators and generators | [24_generators.py](exercises/24_generators.py) |
 | 25 | Decorators and function metadata | [25_decorators.py](exercises/25_decorators.py) |
+| 26 | Files and context managers | [26_files.py](exercises/26_files.py) |
+| 27 | JSON and CSV serialization | [27_serialization.py](exercises/27_serialization.py) |
