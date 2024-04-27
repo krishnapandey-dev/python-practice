@@ -5,7 +5,7 @@ Standalone exercises with executable checks.
 Requires Python 3.8 or later. Run one exercise:
 
 ```sh
-python3 exercises/27_serialization.py
+python3 exercises/29_search.py
 ```
 
 | Lesson | Topic | Source |
@@ -37,3 +37,5 @@ python3 exercises/27_serialization.py
 | 25 | Decorators and function metadata | [25_decorators.py](exercises/25_decorators.py) |
 | 26 | Files and context managers | [26_files.py](exercises/26_files.py) |
 | 27 | JSON and CSV serialization | [27_serialization.py](exercises/27_serialization.py) |
+| 28 | Stacks queues and balanced brackets | [28_stack_queue.py](exercises/28_stack_queue.py) |
+| 29 | Search algorithms | [29_search.py](exercises/29_search.py) |
