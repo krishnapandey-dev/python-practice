@@ -5,7 +5,7 @@ Standalone exercises with executable checks.
 Requires Python 3.8 or later. Run one exercise:
 
 ```sh
-python3 exercises/29_search.py
+python3 exercises/31_graphs.py
 ```
 
 | Lesson | Topic | Source |
@@ -39,3 +39,5 @@ python3 exercises/29_search.py
 | 27 | JSON and CSV serialization | [27_serialization.py](exercises/27_serialization.py) |
 | 28 | Stacks queues and balanced brackets | [28_stack_queue.py](exercises/28_stack_queue.py) |
 | 29 | Search algorithms | [29_search.py](exercises/29_search.py) |
+| 30 | Merge sort | [30_merge_sort.py](exercises/30_merge_sort.py) |
+| 31 | Graph breadth first search | [31_graphs.py](exercises/31_graphs.py) |
