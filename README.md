@@ -5,7 +5,7 @@ Standalone exercises with executable checks.
 Requires Python 3.8 or later. Run one exercise:
 
 ```sh
-python3 exercises/31_graphs.py
+python3 exercises/32_gradebook.py
 ```
 
 | Lesson | Topic | Source |
@@ -41,3 +41,4 @@ python3 exercises/31_graphs.py
 | 29 | Search algorithms | [29_search.py](exercises/29_search.py) |
 | 30 | Merge sort | [30_merge_sort.py](exercises/30_merge_sort.py) |
 | 31 | Graph breadth first search | [31_graphs.py](exercises/31_graphs.py) |
+| 32 | Gradebook mini project | [32_gradebook.py](exercises/32_gradebook.py) |
